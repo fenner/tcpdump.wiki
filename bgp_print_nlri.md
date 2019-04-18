@@ -5,4 +5,5 @@ The steps for this project:
    1. NLRI printing
    2. Error handling (turns out the `MP_REACH_NLRI` default case was dead code, and wrong, but doesn't matter tat it's wrong since it's dead)
 2. Add tests to increase code coverage of printers
+   1. [Current coverage with existing tests](bgp_print_nlri-code-coverage-with-existing-tests)
 3. Run tests on old and refactored code
